@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>مرمية العُلا | Maramiya Al Ola — مرمية فلسطينية جبلية من الأرض المقدسة</title>
-  <meta name="description" content="مرمية العُلا — مرمية فلسطينية جبلية فاخرة من الأرض المقدسة. شاي مع مرمية جبلية، ومرمية جبلية مجففة ٤٠ غم. Premium Palestinian Sage from the Holy Land.">
+  <meta name="description" content="مرمية العُلا — مرمية فلسطينية جبلية فاخرة من الأرض المقدسة. شاي مع مرمية جبلية، ومرمية جبلية مجففة ٤٠ غم. Maramiya Al Ola — Premium Palestinian Sage from the Holy Land.">
   <meta property="og:title" content="مرمية العُلا | Maramiya Al Ola">
-  <meta property="og:description" content="من أعالي الجبال... إلى صفاء فنجانك. مرمية فلسطينية جبلية من الأرض المقدسة.">
+  <meta property="og:description" content="من أعالي الجبال... إلى صفاء فنجانك · From the mountain heights... to the clarity of your cup.">
   <meta property="og:image" content="assets/images/sage-box.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:wght@500;600&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -38,22 +38,27 @@
   <!-- ============ NAV ============ -->
   <header class="nav" id="top">
     <div class="container nav__inner">
-      <a href="#top" class="brand" aria-label="مرمية العُلا">
+      <a href="#top" class="brand" aria-label="مرمية العُلا — Maramiya Al Ola">
         <svg class="brand__mark"><use href="#logo-mark"/></svg>
         <span class="brand__text">
           <span class="brand__ar">مرمية العُلا</span>
           <span class="brand__en">MARAMIYA AL OLA</span>
         </span>
       </a>
-      <button class="nav__toggle" aria-label="القائمة" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="nav__actions">
+        <button class="lang-switch" type="button" aria-label="Switch language / تغيير اللغة">
+          <span data-lang-label="ar">عربي</span><span class="lang-switch__sep">|</span><span data-lang-label="en">EN</span>
+        </button>
+        <button class="nav__toggle" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
       <nav class="nav__links">
-        <a href="#story">الحكاية</a>
-        <a href="#products">منتجاتنا</a>
-        <a href="#benefits">الفوائد</a>
-        <a href="#howto">طريقة التحضير</a>
-        <a href="#contact" class="btn btn--small">اطلب الآن</a>
+        <a href="#story" data-i18n="nav.story">الحكاية</a>
+        <a href="#products" data-i18n="nav.products">منتجاتنا</a>
+        <a href="#benefits" data-i18n="nav.benefits">الفوائد</a>
+        <a href="#howto" data-i18n="nav.howto">طريقة التحضير</a>
+        <a href="#contact" class="btn btn--small" data-i18n="nav.order">اطلب الآن</a>
       </nav>
     </div>
   </header>
@@ -70,22 +75,22 @@
       <div class="hero__text reveal">
         <p class="eyebrow">من الأرض المقدّسة · From the Holy Land</p>
         <h1 class="hero__title">مرمية العُلا</h1>
-        <p class="hero__en">PREMIUM PALESTINIAN SAGE</p>
+        <p class="hero__en">MARAMIYA AL OLA · PREMIUM PALESTINIAN SAGE</p>
         <div class="divider"><span></span><svg><use href="#leaf"/></svg><span></span></div>
-        <p class="hero__tagline">من أعالي الجبال... إلى صفاء فنجانك</p>
-        <p class="hero__lead">
+        <p class="hero__tagline" data-i18n="hero.tagline">من أعالي الجبال... إلى صفاء فنجانك</p>
+        <p class="hero__lead" data-i18n="hero.lead">
           أوراق مرمية جبلية قُطفت من سفوح فلسطين، أرضِ الأنبياء والزيتون،
           جُفّفت بعناية لتحمل إليك عبق الأرض المباركة ودفء البيوت القديمة في كل كاسة شاي.
         </p>
         <div class="hero__cta">
-          <a href="#products" class="btn">اكتشف منتجاتنا</a>
-          <a href="#story" class="btn btn--ghost">حكاية الاسم</a>
+          <a href="#products" class="btn" data-i18n="hero.cta1">اكتشف منتجاتنا</a>
+          <a href="#story" class="btn btn--ghost" data-i18n="hero.cta2">حكاية الاسم</a>
         </div>
       </div>
       <div class="hero__visual reveal">
         <div class="hero__glow"></div>
-        <img src="assets/images/sage-box.jpg" alt="علبة مرمية العُلا - مرمية فلسطينية جبلية" class="hero__img hero__img--back">
-        <img src="assets/images/sage-tea-box.jpg" alt="علبة شاي مع مرمية جبلية من مرمية العُلا" class="hero__img hero__img--front">
+        <img src="assets/images/sage-box.jpg" alt="Maramiya Al Ola — مرمية العُلا" class="hero__img hero__img--back">
+        <img src="assets/images/sage-tea-box.jpg" alt="Tea with Mountain Sage — شاي مع مرمية جبلية" class="hero__img hero__img--front">
       </div>
     </div>
   </section>
@@ -93,9 +98,9 @@
   <!-- ============ SLOGAN STRIP ============ -->
   <section class="strip">
     <div class="container strip__inner">
-      <p class="strip__small">مو مرمية لحالها... ولا شاي لحاله</p>
-      <p class="strip__big">شاي مع مرمية جبلية</p>
-      <p class="strip__small strip__gold">لكاسة شاي بتعدّل المزاج بدقيقة</p>
+      <p class="strip__small" data-i18n="strip.1">مو مرمية لحالها... ولا شاي لحاله</p>
+      <p class="strip__big" data-i18n="strip.2">شاي مع مرمية جبلية</p>
+      <p class="strip__small strip__gold" data-i18n="strip.3">لكاسة شاي بتعدّل المزاج بدقيقة</p>
     </div>
   </section>
 
@@ -115,7 +120,6 @@
             <circle cx="150" cy="140" r="130" fill="url(#halo)"/>
             <circle cx="150" cy="120" r="58" fill="none" stroke="#b8933f" stroke-width="1.4"/>
             <circle cx="150" cy="120" r="66" fill="none" stroke="#b8933f" stroke-width=".6" stroke-dasharray="2 5"/>
-            <!-- sage sprig -->
             <g transform="translate(150 372) scale(.8)">
               <path d="M0 0 C0 -60 2 -140 0 -230" stroke="#5d6b4f" stroke-width="3" fill="none"/>
               <g fill="#8a9a78">
@@ -128,30 +132,31 @@
                 <path d="M0 -205 C-8 -220 -6 -238 0 -250 C6 -238 8 -220 0 -205 Z"/>
               </g>
             </g>
-            <text x="150" y="128" text-anchor="middle" font-family="Aref Ruqaa, Amiri, serif" font-size="30" fill="#9c7a2e">مريم</text>
+            <text x="150" y="122" text-anchor="middle" font-family="Aref Ruqaa, Amiri, serif" font-size="30" fill="#9c7a2e">مريم</text>
+            <text x="150" y="150" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="15" letter-spacing="3" fill="#9c7a2e">MARY</text>
           </svg>
         </div>
       </div>
       <div class="story__text reveal">
-        <p class="eyebrow">حكاية من أجدادنا</p>
-        <h2 class="section__title">لماذا سُمّيت «مرمية»؟</h2>
-        <p>
+        <p class="eyebrow" data-i18n="story.eyebrow">حكاية من أجدادنا</p>
+        <h2 class="section__title" data-i18n="story.title">لماذا سُمّيت «مرمية»؟</h2>
+        <p data-i18n="story.p1">
           يحكي كبارنا في قرى فلسطين حكايةً توارثتها الجدّات جيلاً بعد جيل:
           أن اسم <strong>المرمية</strong> جاء نسبةً إلى <strong>السيدة مريم العذراء</strong>،
           أمّ المسيح عيسى عليه السلام.
         </p>
-        <blockquote class="quote">
+        <blockquote class="quote" data-i18n="story.quote">
           يُقال إنّ مريم، في ساعة ولادة المسيح، أمسكت بهذه النبتة الطيّبة،
           ومسحت جبينها بأوراقها، فوجدت فيها راحةً وسكينة…
           فباركتها، وصارت تُعرف من يومها باسمها: <span>مَرمية</span>.
         </blockquote>
-        <p>
+        <p data-i18n="story.p2">
           ومنذ ذلك الزمان، بقيت المرمية رفيقة البيت الفلسطيني؛
           تُقطف من الجبال، وتُعلّق لتجفّ في ظلّ الدار،
           وتُضاف إلى كاسة الشاي بعد الغداء وفي سهرات الشتاء،
           وتُقدَّم للضيف عنوانًا للكرم والدفء.
         </p>
-        <p class="story__note">
+        <p class="story__note" data-i18n="story.note">
           في <strong>مرمية العُلا</strong> نحمل هذه الحكاية ونقدّمها لكم كما عرفها أجدادنا:
           مرمية جبلية أصيلة من الأرض المقدّسة، بنكهتها الصافية ورائحتها التي تعيدك إلى البيت.
         </p>
@@ -164,52 +169,52 @@
     <div class="container">
       <header class="section__head reveal">
         <p class="eyebrow">منتجاتنا · Our Products</p>
-        <h2 class="section__title">اختر كاستك المفضّلة</h2>
-        <p class="section__sub">منتجان، وأصل واحد: مرمية جبلية فلسطينية مختارة بعناية.</p>
+        <h2 class="section__title" data-i18n="products.title">اختر كاستك المفضّلة</h2>
+        <p class="section__sub" data-i18n="products.sub">منتجان، وأصل واحد: مرمية جبلية فلسطينية مختارة بعناية.</p>
       </header>
 
       <div class="products__grid">
         <article class="product reveal">
           <div class="product__img">
-            <img src="assets/images/sage-tea-box.jpg" alt="شاي مع مرمية جبلية - أكياس شاي">
-            <span class="badge">أكياس شاي</span>
+            <img src="assets/images/sage-tea-box.jpg" alt="شاي مع مرمية جبلية — Tea with Mountain Sage">
+            <span class="badge" data-i18n="p1.badge">أكياس شاي</span>
           </div>
           <div class="product__body">
-            <h3>شاي مع مرمية جبلية</h3>
-            <p class="product__en">Black Tea with Mountain Sage — Tea Bags</p>
-            <p>
+            <h3 data-i18n="p1.title">شاي مع مرمية جبلية</h3>
+            <p class="product__sub" data-i18n="p1.sub">Black Tea with Mountain Sage — Tea Bags</p>
+            <p data-i18n="p1.desc">
               مزيج متوازن من الشاي الأسود الفاخر وأوراق المرمية الجبلية،
               معبّأ في أكياس شاي (ميداليات) جاهزة. كاسة شاي فلسطينية أصيلة بدون تعب —
               «مو مرمية لحالها ولا شاي لحاله».
             </p>
             <ul class="product__list">
-              <li>شاي أسود + مرمية جبلية في كيس واحد</li>
-              <li>جاهز خلال ٣–٤ دقائق</li>
-              <li>مثالي للبيت، المكتب والسفر</li>
+              <li data-i18n="p1.l1">شاي أسود + مرمية جبلية في كيس واحد</li>
+              <li data-i18n="p1.l2">جاهز خلال ٣–٤ دقائق</li>
+              <li data-i18n="p1.l3">مثالي للبيت، المكتب والسفر</li>
             </ul>
-            <a href="#contact" class="btn btn--full">اطلب الآن</a>
+            <a href="#contact" class="btn btn--full" data-i18n="nav.order">اطلب الآن</a>
           </div>
         </article>
 
         <article class="product reveal">
           <div class="product__img">
-            <img src="assets/images/sage-box.jpg" alt="مرمية العُلا - مرمية جبلية مجففة ٤٠ غرام">
-            <span class="badge">٤٠ غم</span>
+            <img src="assets/images/sage-box.jpg" alt="مرمية العُلا ٤٠ غم — Maramiya Al Ola 40g">
+            <span class="badge" data-i18n="p2.badge">٤٠ غم</span>
           </div>
           <div class="product__body">
-            <h3>مرمية العُلا — مرمية جبلية</h3>
-            <p class="product__en">Pure Palestinian Mountain Sage — 40g</p>
-            <p>
+            <h3 data-i18n="p2.title">مرمية العُلا — مرمية جبلية</h3>
+            <p class="product__sub" data-i18n="p2.sub">Pure Palestinian Mountain Sage — 40g</p>
+            <p data-i18n="p2.desc">
               أوراق مرمية جبلية مجففة طبيعيًا، ١٠٠٪ بدون إضافات.
               أضفها إلى شايك بالطريقة التي تحبها، أو حضّرها منقوعًا دافئًا لوحدها.
               من أعالي الجبال... إلى صفاء فنجانك.
             </p>
             <ul class="product__list">
-              <li>أوراق مرمية كاملة مجففة طبيعيًا</li>
-              <li>الوزن الصافي: ٤٠ غرام</li>
-              <li>للشاي، أو كمنقوع أعشاب لوحدها</li>
+              <li data-i18n="p2.l1">أوراق مرمية كاملة مجففة طبيعيًا</li>
+              <li data-i18n="p2.l2">الوزن الصافي: ٤٠ غرام</li>
+              <li data-i18n="p2.l3">للشاي، أو كمنقوع أعشاب لوحدها</li>
             </ul>
-            <a href="#contact" class="btn btn--full">اطلب الآن</a>
+            <a href="#contact" class="btn btn--full" data-i18n="nav.order">اطلب الآن</a>
           </div>
         </article>
       </div>
@@ -220,44 +225,44 @@
   <section class="benefits section" id="benefits">
     <div class="container">
       <header class="section__head reveal">
-        <p class="eyebrow">من حكمة الأجداد</p>
-        <h2 class="section__title">فوائد المرمية</h2>
-        <p class="section__sub">عُرفت المرمية في الطب الشعبي الفلسطيني منذ مئات السنين، وهذه أشهر استخداماتها التقليدية:</p>
+        <p class="eyebrow" data-i18n="benefits.eyebrow">من حكمة الأجداد</p>
+        <h2 class="section__title" data-i18n="benefits.title">فوائد المرمية</h2>
+        <p class="section__sub" data-i18n="benefits.sub">عُرفت المرمية في الطب الشعبي الفلسطيني منذ مئات السنين، وهذه أشهر استخداماتها التقليدية:</p>
       </header>
 
       <div class="benefits__grid">
         <div class="benefit reveal">
           <div class="benefit__icon"><svg><use href="#leaf"/></svg></div>
-          <h3>مريحة للمعدة</h3>
-          <p>تُشرب تقليديًا بعد الأكل للمساعدة على الهضم وتخفيف الانتفاخ والغازات.</p>
+          <h3 data-i18n="b1.t">مريحة للمعدة</h3>
+          <p data-i18n="b1.d">تُشرب تقليديًا بعد الأكل للمساعدة على الهضم وتخفيف الانتفاخ والغازات.</p>
         </div>
         <div class="benefit reveal">
           <div class="benefit__icon"><svg><use href="#leaf"/></svg></div>
-          <h3>غنية بمضادات الأكسدة</h3>
-          <p>تحتوي أوراقها على مركّبات طبيعية مضادة للأكسدة مثل حمض الروزمارينيك.</p>
+          <h3 data-i18n="b2.t">غنية بمضادات الأكسدة</h3>
+          <p data-i18n="b2.d">تحتوي أوراقها على مركّبات طبيعية مضادة للأكسدة مثل حمض الروزمارينيك.</p>
         </div>
         <div class="benefit reveal">
           <div class="benefit__icon"><svg><use href="#leaf"/></svg></div>
-          <h3>تهدئة الحلق</h3>
-          <p>منقوعها الدافئ رفيق أيام البرد والشتاء، ويُستعمل للغرغرة لتلطيف الحلق.</p>
+          <h3 data-i18n="b3.t">تهدئة الحلق</h3>
+          <p data-i18n="b3.d">منقوعها الدافئ رفيق أيام البرد والشتاء، ويُستعمل للغرغرة لتلطيف الحلق.</p>
         </div>
         <div class="benefit reveal">
           <div class="benefit__icon"><svg><use href="#leaf"/></svg></div>
-          <h3>تعدّل المزاج</h3>
-          <p>رائحتها العطرية ودفء كاستها يمنحان شعورًا بالراحة والاسترخاء.</p>
+          <h3 data-i18n="b4.t">تعدّل المزاج</h3>
+          <p data-i18n="b4.d">رائحتها العطرية ودفء كاستها يمنحان شعورًا بالراحة والاسترخاء.</p>
         </div>
         <div class="benefit reveal">
           <div class="benefit__icon"><svg><use href="#leaf"/></svg></div>
-          <h3>انتعاش الفم</h3>
-          <p>استُخدمت قديمًا لإنعاش النَفَس والعناية باللثة بفضل خصائصها العطرية.</p>
+          <h3 data-i18n="b5.t">انتعاش الفم</h3>
+          <p data-i18n="b5.d">استُخدمت قديمًا لإنعاش النَفَس والعناية باللثة بفضل خصائصها العطرية.</p>
         </div>
         <div class="benefit reveal">
           <div class="benefit__icon"><svg><use href="#leaf"/></svg></div>
-          <h3>صفاء الذهن</h3>
-          <p>اسمها العلمي <em>Salvia</em> مشتق من «الشفاء»، وارتبطت قديمًا بالتركيز والذاكرة.</p>
+          <h3 data-i18n="b6.t">صفاء الذهن</h3>
+          <p data-i18n="b6.d">اسمها العلمي <em>Salvia</em> مشتق من «الشفاء»، وارتبطت قديمًا بالتركيز والذاكرة.</p>
         </div>
       </div>
-      <p class="disclaimer">
+      <p class="disclaimer" data-i18n="benefits.disclaimer">
         * المعلومات أعلاه مبنية على الاستخدامات التقليدية والشعبية، وليست بديلاً عن الاستشارة الطبية.
         يُنصح بالاعتدال، وعلى الحوامل والمرضعات ومن يتناولون أدوية استشارة الطبيب قبل الاستخدام.
       </p>
@@ -268,46 +273,46 @@
   <section class="howto section" id="howto">
     <div class="container">
       <header class="section__head reveal">
-        <p class="eyebrow">طريقة التحضير</p>
-        <h2 class="section__title">كيف تحضّر كاسة شاي بالمرمية؟</h2>
+        <p class="eyebrow" data-i18n="howto.eyebrow">طريقة التحضير</p>
+        <h2 class="section__title" data-i18n="howto.title">كيف تحضّر كاسة شاي بالمرمية؟</h2>
       </header>
 
       <div class="tabs reveal">
         <div class="tabs__nav" role="tablist">
-          <button class="tabs__btn is-active" role="tab" data-tab="bags">شاي مع مرمية (أكياس)</button>
-          <button class="tabs__btn" role="tab" data-tab="leaves">مرمية مع الشاي (إبريق)</button>
-          <button class="tabs__btn" role="tab" data-tab="pure">منقوع مرمية لوحدها</button>
+          <button class="tabs__btn is-active" role="tab" data-tab="bags" data-i18n="tab.bags">شاي مع مرمية (أكياس)</button>
+          <button class="tabs__btn" role="tab" data-tab="leaves" data-i18n="tab.leaves">مرمية مع الشاي (إبريق)</button>
+          <button class="tabs__btn" role="tab" data-tab="pure" data-i18n="tab.pure">منقوع مرمية لوحدها</button>
         </div>
 
         <div class="tabs__panel is-active" id="tab-bags" role="tabpanel">
           <ol class="steps">
-            <li><span class="steps__n">١</span><div><h4>اغلِ الماء</h4><p>سخّن الماء حتى درجة الغليان.</p></div></li>
-            <li><span class="steps__n">٢</span><div><h4>ضع الكيس</h4><p>ضع كيس «شاي مع مرمية جبلية» في الكاسة واسكب الماء الساخن فوقه.</p></div></li>
-            <li><span class="steps__n">٣</span><div><h4>انتظر ٣–٤ دقائق</h4><p>غطِّ الكاسة لتحتفظ بزيوت المرمية العطرية، ثم أخرج الكيس.</p></div></li>
-            <li><span class="steps__n">٤</span><div><h4>حلِّ واستمتع</h4><p>أضف السكر حسب رغبتك… وخلّي الكاسة تعدّل المزاج بدقيقة.</p></div></li>
+            <li><span class="steps__n">1</span><div><h4 data-i18n="s.bags.1t">اغلِ الماء</h4><p data-i18n="s.bags.1d">سخّن الماء حتى درجة الغليان.</p></div></li>
+            <li><span class="steps__n">2</span><div><h4 data-i18n="s.bags.2t">ضع الكيس</h4><p data-i18n="s.bags.2d">ضع كيس «شاي مع مرمية جبلية» في الكاسة واسكب الماء الساخن فوقه.</p></div></li>
+            <li><span class="steps__n">3</span><div><h4 data-i18n="s.bags.3t">انتظر ٣–٤ دقائق</h4><p data-i18n="s.bags.3d">غطِّ الكاسة لتحتفظ بزيوت المرمية العطرية، ثم أخرج الكيس.</p></div></li>
+            <li><span class="steps__n">4</span><div><h4 data-i18n="s.bags.4t">حلِّ واستمتع</h4><p data-i18n="s.bags.4d">أضف السكر حسب رغبتك… وخلّي الكاسة تعدّل المزاج بدقيقة.</p></div></li>
           </ol>
         </div>
 
         <div class="tabs__panel" id="tab-leaves" role="tabpanel">
           <ol class="steps">
-            <li><span class="steps__n">١</span><div><h4>حضّر الشاي</h4><p>اغلِ الماء في الإبريق وأضف الشاي الأسود كالمعتاد (ملعقة صغيرة لكل كاسة).</p></div></li>
-            <li><span class="steps__n">٢</span><div><h4>أطفئ النار</h4><p>بعد أن يغلي الشاي، أطفئ النار — المرمية لا تُغلى كي لا تصبح مُرّة.</p></div></li>
-            <li><span class="steps__n">٣</span><div><h4>أضف المرمية</h4><p>أضف ٣–٤ أوراق من «مرمية العُلا» للإبريق (أو ورقتين لكل كاسة).</p></div></li>
-            <li><span class="steps__n">٤</span><div><h4>غطِّ واترك ٣–٥ دقائق</h4><p>غطِّ الإبريق لتنقع المرمية، ثم صبّ في الكاسات وأضف السكر حسب الرغبة.</p></div></li>
+            <li><span class="steps__n">1</span><div><h4 data-i18n="s.leaves.1t">حضّر الشاي</h4><p data-i18n="s.leaves.1d">اغلِ الماء في الإبريق وأضف الشاي الأسود كالمعتاد (ملعقة صغيرة لكل كاسة).</p></div></li>
+            <li><span class="steps__n">2</span><div><h4 data-i18n="s.leaves.2t">أطفئ النار</h4><p data-i18n="s.leaves.2d">بعد أن يغلي الشاي، أطفئ النار — المرمية لا تُغلى كي لا تصبح مُرّة.</p></div></li>
+            <li><span class="steps__n">3</span><div><h4 data-i18n="s.leaves.3t">أضف المرمية</h4><p data-i18n="s.leaves.3d">أضف ٣–٤ أوراق من «مرمية العُلا» للإبريق (أو ورقتين لكل كاسة).</p></div></li>
+            <li><span class="steps__n">4</span><div><h4 data-i18n="s.leaves.4t">غطِّ واترك ٣–٥ دقائق</h4><p data-i18n="s.leaves.4d">غطِّ الإبريق لتنقع المرمية، ثم صبّ في الكاسات وأضف السكر حسب الرغبة.</p></div></li>
           </ol>
         </div>
 
         <div class="tabs__panel" id="tab-pure" role="tabpanel">
           <ol class="steps">
-            <li><span class="steps__n">١</span><div><h4>اغلِ الماء</h4><p>سخّن كوبًا من الماء حتى الغليان ثم اتركه دقيقة ليهدأ قليلاً.</p></div></li>
-            <li><span class="steps__n">٢</span><div><h4>أضف المرمية</h4><p>ضع ملعقة صغيرة من أوراق المرمية (٤–٥ أوراق) في الكوب.</p></div></li>
-            <li><span class="steps__n">٣</span><div><h4>انقع ٥ دقائق</h4><p>غطِّ الكوب واتركه ينقع ٥ دقائق، ثم صفّه.</p></div></li>
-            <li><span class="steps__n">٤</span><div><h4>حسب ذوقك</h4><p>يمكن تحليته بالعسل وإضافة شريحة ليمون لنكهة منعشة.</p></div></li>
+            <li><span class="steps__n">1</span><div><h4 data-i18n="s.pure.1t">اغلِ الماء</h4><p data-i18n="s.pure.1d">سخّن كوبًا من الماء حتى الغليان ثم اتركه دقيقة ليهدأ قليلاً.</p></div></li>
+            <li><span class="steps__n">2</span><div><h4 data-i18n="s.pure.2t">أضف المرمية</h4><p data-i18n="s.pure.2d">ضع ملعقة صغيرة من أوراق المرمية (٤–٥ أوراق) في الكوب.</p></div></li>
+            <li><span class="steps__n">3</span><div><h4 data-i18n="s.pure.3t">انقع ٥ دقائق</h4><p data-i18n="s.pure.3d">غطِّ الكوب واتركه ينقع ٥ دقائق، ثم صفّه.</p></div></li>
+            <li><span class="steps__n">4</span><div><h4 data-i18n="s.pure.4t">حسب ذوقك</h4><p data-i18n="s.pure.4d">يمكن تحليته بالعسل وإضافة شريحة ليمون لنكهة منعشة.</p></div></li>
           </ol>
         </div>
       </div>
 
-      <p class="tip reveal">
+      <p class="tip reveal" data-i18n="howto.tip">
         <strong>سرّ الجدّات:</strong> لا تغلِ أوراق المرمية مع الماء أبدًا — أضفها بعد الغلي وغطِّ الإبريق،
         فتحتفظ برائحتها ونكهتها الصافية بدون مرارة.
       </p>
@@ -318,16 +323,16 @@
   <section class="land">
     <div class="container land__inner reveal">
       <svg class="land__mark"><use href="#logo-mark"/></svg>
-      <h2>من الأرض المقدّسة إلى بيتك</h2>
-      <p>
+      <h2 data-i18n="land.title">من الأرض المقدّسة إلى بيتك</h2>
+      <p data-i18n="land.text">
         من الجبال التي مشى فيها الأنبياء، وتحت شمس فلسطين ونسيمها،
         تنمو المرمية بريّةً على السفوح بين الصخور والزيتون.
         نقطفها في موسمها، ونجففها بالطريقة التقليدية، لتصلك نقيّةً كما خلقها الله.
       </p>
       <div class="land__stats">
-        <div><strong>١٠٠٪</strong><span>مرمية طبيعية</span></div>
-        <div><strong>جبلية</strong><span>من سفوح فلسطين</span></div>
-        <div><strong>تقليدي</strong><span>تجفيف في الظل</span></div>
+        <div><strong data-i18n="land.s1">١٠٠٪</strong><span data-i18n="land.s1d">مرمية طبيعية</span></div>
+        <div><strong data-i18n="land.s2">جبلية</strong><span data-i18n="land.s2d">من سفوح فلسطين</span></div>
+        <div><strong data-i18n="land.s3">تقليدي</strong><span data-i18n="land.s3d">تجفيف في الظل</span></div>
       </div>
     </div>
   </section>
@@ -336,30 +341,28 @@
   <section class="contact section" id="contact">
     <div class="container contact__inner">
       <div class="contact__text reveal">
-        <p class="eyebrow">اطلب الآن</p>
-        <h2 class="section__title">خلّي المرمية تكون ضيفة بيتك</h2>
-        <p>للطلب، البيع بالجملة، أو للاستفسار عن نقاط البيع — تواصلوا معنا مباشرة.</p>
+        <p class="eyebrow" data-i18n="nav.order">اطلب الآن</p>
+        <h2 class="section__title" data-i18n="contact.title">خلّي المرمية تكون ضيفة بيتك</h2>
+        <p data-i18n="contact.text">للطلب، البيع بالجملة، أو للاستفسار عن نقاط البيع — تواصلوا معنا مباشرة.</p>
         <div class="contact__buttons">
           <!-- TODO: replace 970000000000 with the real WhatsApp number (international format, no + or spaces) -->
-          <a class="btn btn--whatsapp" href="https://wa.me/970000000000?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A8%D8%AF%D9%8A%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D8%B1%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7" target="_blank" rel="noopener">
-            واتساب
-          </a>
+          <a class="btn btn--whatsapp" id="waLink" href="https://wa.me/970000000000" target="_blank" rel="noopener" data-i18n="contact.whatsapp">واتساب</a>
           <!-- TODO: replace with the real Instagram handle -->
-          <a class="btn btn--ghost" href="https://instagram.com/" target="_blank" rel="noopener">إنستغرام</a>
+          <a class="btn btn--ghost" href="https://instagram.com/" target="_blank" rel="noopener" data-i18n="contact.instagram">إنستغرام</a>
         </div>
       </div>
       <form class="contact__form reveal" id="orderForm">
-        <label>الاسم<input type="text" name="name" required></label>
-        <label>رقم الهاتف<input type="tel" name="phone" required></label>
-        <label>المنتج
+        <label><span data-i18n="form.name">الاسم</span><input type="text" name="name" required></label>
+        <label><span data-i18n="form.phone">رقم الهاتف</span><input type="tel" name="phone" required></label>
+        <label><span data-i18n="form.product">المنتج</span>
           <select name="product">
-            <option>شاي مع مرمية جبلية (أكياس)</option>
-            <option>مرمية العُلا — مرمية جبلية ٤٠ غم</option>
-            <option>الاثنين معًا</option>
+            <option value="tea" data-i18n="form.opt1">شاي مع مرمية جبلية (أكياس)</option>
+            <option value="sage" data-i18n="form.opt2">مرمية العُلا — مرمية جبلية ٤٠ غم</option>
+            <option value="both" data-i18n="form.opt3">الاثنين معًا</option>
           </select>
         </label>
-        <label>الكمية<input type="number" name="qty" min="1" value="1"></label>
-        <button type="submit" class="btn btn--full">أرسل الطلب عبر واتساب</button>
+        <label><span data-i18n="form.qty">الكمية</span><input type="number" name="qty" min="1" value="1"></label>
+        <button type="submit" class="btn btn--full" data-i18n="form.submit">أرسل الطلب عبر واتساب</button>
       </form>
     </div>
   </section>
@@ -375,10 +378,12 @@
         </span>
       </div>
       <p class="footer__tag">من أعالي الجبال... إلى صفاء فنجانك</p>
-      <p class="footer__copy">© <span id="year"></span> مرمية العُلا. جميع الحقوق محفوظة.</p>
+      <p class="footer__tag footer__tag--en">From the mountain heights... to the clarity of your cup</p>
+      <p class="footer__copy">© <span id="year"></span> <span data-i18n="footer.copy">مرمية العُلا. جميع الحقوق محفوظة.</span></p>
     </div>
   </footer>
 
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

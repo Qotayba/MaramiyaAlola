@@ -47,16 +47,15 @@ const io = new IntersectionObserver(
 );
 document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
-// Order form -> WhatsApp message
+// Order form -> WhatsApp message (in the visitor's current language)
 document.getElementById("orderForm").addEventListener("submit", (e) => {
   e.preventDefault();
   const f = new FormData(e.target);
-  const msg =
-    `مرحبا، بدي أطلب من مرمية العُلا:\n` +
-    `الاسم: ${f.get("name")}\n` +
-    `الهاتف: ${f.get("phone")}\n` +
-    `المنتج: ${f.get("product")}\n` +
-    `الكمية: ${f.get("qty")}`;
+  const product = e.target.product.selectedOptions[0].textContent.trim();
+  const en = document.documentElement.lang === "en";
+  const msg = en
+    ? `Hello, I would like to order from Maramiya Al Ola:\nName: ${f.get("name")}\nPhone: ${f.get("phone")}\nProduct: ${product}\nQuantity: ${f.get("qty")}`
+    : `مرحبا، بدي أطلب من مرمية العُلا:\nالاسم: ${f.get("name")}\nالهاتف: ${f.get("phone")}\nالمنتج: ${product}\nالكمية: ${f.get("qty")}`;
   window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank");
 });
 
